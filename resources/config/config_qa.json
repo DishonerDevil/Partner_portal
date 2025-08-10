@@ -1,0 +1,178 @@
+{
+  "environment": "qa",
+  "base_url": "https://qa-partner.gripinvest.in",
+  "api_url": "https://qa-api.gripinvest.in",
+  "timeout": 30000,
+  "browser": {
+    "type": "chromium",
+    "headless": true,
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "slow_mo": 0
+  },
+  "mobile_devices": {
+    "iPhone_12": {
+      "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 14_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "device_scale_factor": 3,
+      "is_mobile": true,
+      "has_touch": true
+    },
+    "Samsung_Galaxy_S20": {
+      "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G981B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.162 Mobile Safari/537.36",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "device_scale_factor": 3,
+      "is_mobile": true,
+      "has_touch": true
+    }
+  },
+  "database": {
+    "mysql": {
+      "host": "qa-db.gripinvest.in",
+      "port": 3306,
+      "database": "partner_portal_qa",
+      "username": "qa_user",
+      "password": "qa_password"
+    },
+    "postgresql": {
+      "host": "qa-pg.gripinvest.in",
+      "port": 5432,
+      "database": "partner_portal_qa",
+      "username": "qa_user",
+      "password": "qa_password"
+    },
+    "mongodb": {
+      "host": "qa-mongo.gripinvest.in",
+      "port": 27017,
+      "database": "partner_portal_qa",
+      "username": "qa_user",
+      "password": "qa_password"
+    }
+  },
+  "api": {
+    "timeout": 30,
+    "retries": 3,
+    "endpoints": {
+      "login": "/api/v1/auth/login",
+      "logout": "/api/v1/auth/logout",
+      "users": "/api/v1/users",
+      "assets": "/api/v1/assets",
+      "orders": "/api/v1/orders",
+      "portfolio": "/api/v1/portfolio",
+      "kyc": "/api/v1/kyc"
+    }
+  },
+  "test_users": {
+    "admin": {
+      "username": "admin@gripinvest.in",
+      "password": "Admin@123",
+      "role": "admin"
+    },
+    "partner": {
+      "username": "partner@gripinvest.in",
+      "password": "Partner@123",
+      "role": "partner"
+    },
+    "user": {
+      "username": "user@gripinvest.in",
+      "password": "User@123",
+      "role": "user"
+    }
+  },
+  "test_data": {
+    "assets": [
+      {
+        "id": "asset_001",
+        "name": "Test Bond Asset",
+        "type": "bond",
+        "amount": 100000,
+        "tenure": 12,
+        "interest_rate": 8.5
+      },
+      {
+        "id": "asset_002",
+        "name": "Test FD Asset",
+        "type": "fixed_deposit",
+        "amount": 50000,
+        "tenure": 6,
+        "interest_rate": 7.2
+      }
+    ],
+    "orders": [
+      {
+        "id": "order_001",
+        "asset_id": "asset_001",
+        "amount": 10000,
+        "type": "buy"
+      }
+    ]
+  },
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "automation@gripinvest.in",
+    "password": "app_password",
+    "from_email": "automation@gripinvest.in",
+    "to_email": "qa@gripinvest.in"
+  },
+  "reporting": {
+    "html_report": true,
+    "json_report": true,
+    "allure_report": true,
+    "screenshot_on_failure": true,
+    "video_on_failure": true,
+    "console_logs": true
+  },
+  "notifications": {
+    "slack": {
+      "enabled": false,
+      "webhook_url": "",
+      "channel": "#qa-automation"
+    },
+    "email": {
+      "enabled": true,
+      "on_failure": true,
+      "on_success": false
+    }
+  },
+  "integrations": {
+    "jira": {
+      "enabled": false,
+      "url": "",
+      "username": "",
+      "password": "",
+      "project_key": "GTA"
+    },
+    "testrail": {
+      "enabled": false,
+      "url": "",
+      "username": "",
+      "password": "",
+      "project_id": 1
+    }
+  },
+  "performance": {
+    "page_load_timeout": 10,
+    "api_timeout": 5,
+    "element_timeout": 3
+  },
+  "security": {
+    "ssl_verify": true,
+    "certificate_path": "",
+    "proxy": {
+      "enabled": false,
+      "host": "",
+      "port": "",
+      "username": "",
+      "password": ""
+    }
+  }
+} 

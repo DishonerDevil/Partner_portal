@@ -1,0 +1,4 @@
+WARNING  src.test.features.test_integrated_features:test_integrated_features.py:359 API login failed after 1.21 seconds: No token in password response: {"nextStep":"PROVIDE_2FA","tempToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjE2OCwiZW1haWwiOiJ1ZGl0bmVnaTI3QGdtYWlsLmNvbSIsImNvbmZpZ0lkIjoxLCJwdXJwb3NlIjoiMmZhX3ZlcmlmeSIsImlhdCI6MTc1MTM2NTUyOCwiZXhwIjoxNzUxMzY1ODI4fQ.qgzHnUXmCRiNi9Jx9uq-gIZUqkf-rXmETSHIKrRU4yo"}
+WARNING  src.test.features.test_integrated_features:test_integrated_features.py:372 UI login failed after 31.85 seconds: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[type='password']") to be visible

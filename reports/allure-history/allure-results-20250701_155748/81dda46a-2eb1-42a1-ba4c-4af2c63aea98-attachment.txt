@@ -1,0 +1,3 @@
+WARNING  src.test.features.test_integrated_features:test_integrated_features.py:293 API error handling test: API should reject invalid credentials
+assert 405 in [401, 400]
+ +  where 405 = <Response [405]>.status_code

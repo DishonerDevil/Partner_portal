@@ -1,0 +1,3 @@
+WARNING  src.test.features.test_integrated_features:test_integrated_features.py:430 UI operation failed after 31.78 seconds: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[type='password']") to be visible

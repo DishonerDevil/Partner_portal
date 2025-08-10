@@ -1,0 +1,3 @@
+Total Time: 5.80s
+Max Operation Time: 5.80s
+Efficiency: 1.00

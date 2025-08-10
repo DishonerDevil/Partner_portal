@@ -1,0 +1,1 @@
+POST https://partner-qa1.gripinvest.in/api/auth/login

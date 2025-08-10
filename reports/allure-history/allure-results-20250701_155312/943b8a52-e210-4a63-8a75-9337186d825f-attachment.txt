@@ -1,0 +1,10 @@
+ERROR    asyncio:base_events.py:1871 Exception in callback SyncBase._sync.<locals>.<lambda>() at /Users/gripadmin/Desktop/Grip/GripInvest_Test_Automation/partner-portal-automtation/venv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py:111
+handle: <Handle SyncBase._sync.<locals>.<lambda>() at /Users/gripadmin/Desktop/Grip/GripInvest_Test_Automation/partner-portal-automtation/venv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py:111>
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gripadmin/Desktop/Grip/GripInvest_Test_Automation/partner-portal-automtation/venv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 111, in <lambda>
+    task.add_done_callback(lambda _: g_self.switch())
+                                     ~~~~~~~~~~~~~^^
+greenlet.error: cannot switch to a different thread (which happens to have exited)

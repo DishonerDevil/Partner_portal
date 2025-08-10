@@ -1,0 +1,1 @@
+GET https://partner-qa1.gripinvest.in/api/auth/profile

@@ -1,0 +1,1 @@
+# Features package for partner portal automation tests 
